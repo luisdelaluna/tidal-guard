@@ -336,7 +336,7 @@ class Tidal:
 
 class Discord:
     API = "https://discord.com/api/v10"
-    UA = "DiscordBot (https://github.com/wl03355609/tidal-guard, 1.0)"
+    UA = "DiscordBot (https://github.com/luisdelaluna/tidal-guard, 1.0)"
 
     def __init__(self, bot_token: str = "", webhook_url: str = "", channel_id: str = ""):
         self.bot_token = bot_token

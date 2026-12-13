@@ -77,8 +77,8 @@ Instead of the systemd setup above, you can run the prebuilt image (`linux/amd64
 1. In an empty folder, download the compose file and the example config:
 
    ```bash
-   curl -LO https://raw.githubusercontent.com/wl03355609/tidal-guard/main/docker-compose.yml
-   curl -L -o config.toml https://raw.githubusercontent.com/wl03355609/tidal-guard/main/config.example.toml
+   curl -LO https://raw.githubusercontent.com/luisdelaluna/tidal-guard/main/docker-compose.yml
+   curl -L -o config.toml https://raw.githubusercontent.com/luisdelaluna/tidal-guard/main/config.example.toml
    ```
 
 2. Edit `config.toml`: set `mode`, `backend` and the `[tidal]` / `[discord]` values. Leave `state_dir` alone; in Docker it is always `/data`.

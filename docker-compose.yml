@@ -1,6 +1,6 @@
 services:
   tidal-guard:
-    image: ghcr.io/wl03355609/tidal-guard:latest
+    image: ghcr.io/luisdelaluna/tidal-guard:latest
     # build: .                      # or build the image yourself instead of pulling it
     restart: unless-stopped
     env_file: .env                  # DISCORD_WEBHOOK_URL / DISCORD_BOT_TOKEN / TIDAL_CLIENT_SECRET

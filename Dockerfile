@@ -1,6 +1,6 @@
 FROM python:3.12-slim
 
-LABEL org.opencontainers.image.source="https://github.com/wl03355609/tidal-guard" \
+LABEL org.opencontainers.image.source="https://github.com/luisdelaluna/tidal-guard" \
       org.opencontainers.image.description="Bring back TIDAL tracks lost when a release is taken down and re-published"
 
 ENV PYTHONUNBUFFERED=1 \

@@ -30,7 +30,7 @@ log_debug = __import__("logging").getLogger("tidal-guard").debug
 AUTHORIZE_URL = "https://login.tidal.com/authorize"
 TOKEN_URL = "https://auth.tidal.com/v1/oauth2/token"
 SCOPES = ["user.read", "collection.read", "playlists.read", "search.read"]
-UA = "tidal-guard/1.0 (+https://github.com/wl03355609/tidal-guard)"
+UA = "tidal-guard/1.0 (+https://github.com/luisdelaluna/tidal-guard)"
 
 
 class NotFound(Exception):
